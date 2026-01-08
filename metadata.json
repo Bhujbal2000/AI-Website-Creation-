@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Express Healthcare Portal",
+  "description": "A comprehensive hospital management and information system featuring real-time appointment booking, doctor directory, lab test information, and an AI-powered health assistant.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
